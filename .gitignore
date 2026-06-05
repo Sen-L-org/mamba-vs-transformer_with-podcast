@@ -1,0 +1,12 @@
+# Chặn các file dataset nặng
+*.csv
+*.xlsx
+*.json
+*.jsonl
+!*.jsonl # Nếu file jsonl của bạn nhẹ thì giữ, nếu nặng trên 50MB thì chặn luôn bằng cách xóa dòng này
+
+# Chặn thư viện ảo và cache của Python
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
